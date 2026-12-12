@@ -66,7 +66,7 @@ public class Student {
         }
     }
 
-
+    // Increases credits (only positive values)
     public void addCredits(int c) {
         if (c > 0) {
             credits += c;
@@ -75,14 +75,15 @@ public class Student {
         }
     }
 
-
+    // Sets new GPA using setter validation
     public void updateGPA(double newGPA) {
         setGpa(newGPA);
     }
+    // Returns true if GPA is 3.5 or higher
     public boolean isHonors() {
         return gpa >= 3.5;
     }
-
+    // Returns student information as text
     public String toString() {
         return "Student: " + name + ", ID: " + id + ", Major: " + major
                 + ", GPA: " + gpa + ", Credits: " + credits;
