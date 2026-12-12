@@ -70,7 +70,7 @@ The program models a university with two classes, **Student** and **Course**, an
 5. Uses three static methods on an array of five students:
    - `getTopStudent(Student[] arr)` returns the student with the highest GPA
    - `countHonors(Student[] arr)` returns the number of honors students
-   - `totalCredits(Student[] arr)` returns the sum of all credits
+   - `totalCredits(Student[] arr)` returns the sum of all credit
 
 ## C. Instructions to Compile and Run
 
