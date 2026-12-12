@@ -28,7 +28,7 @@ public class Course {
         this.instructor = instructor;
     }
 
-
+    // Inserts student into array, checks index and null
     public void addStudent(Student s, int index) {
         if (s == null) {
             System.out.println("Student cannot be null");
@@ -39,7 +39,7 @@ public class Course {
         }
     }
 
-
+    // Returns average GPA, skips empty places
     public double courseAverageGPA() {
         double sum = 0;
         int count = 0;
@@ -55,7 +55,7 @@ public class Course {
         return sum / count;
     }
 
-
+    // Returns student with maximum credits
     public Student highestCreditStudent() {
         Student best = null;
         for (int i = 0; i < students.length; i++) {
@@ -69,7 +69,7 @@ public class Course {
     }
 
 
-
+    // Returns course summary
     public String toString() {
         String result = "Course: " + courseName + ", Instructor: " + instructor + "\n";
         for (int i = 0; i < students.length; i++) {
