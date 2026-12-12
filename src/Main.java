@@ -50,7 +50,7 @@ public class Main {
         System.out.println("Total credits: " + totalCredits(arr));
     }
 
-
+    // Returns student with highest GPA
     public static Student getTopStudent(Student[] arr) {
         Student top = arr[0];
         for (int i = 1; i < arr.length; i++) {
@@ -61,7 +61,7 @@ public class Main {
         return top;
     }
 
-
+    // Counts students with GPA >= 3.5
     public static int countHonors(Student[] arr) {
         int count = 0;
         for (int i = 0; i < arr.length; i++) {
@@ -72,7 +72,7 @@ public class Main {
         return count;
     }
 
-
+    // Returns sum of all credits
     public static int totalCredits(Student[] arr) {
         int total = 0;
         for (int i = 0; i < arr.length; i++) {
